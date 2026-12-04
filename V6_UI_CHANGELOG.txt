@@ -1,0 +1,8 @@
+Velora V6 UI refresh
+- Reworked theme and typography.
+- New home dashboard and navigation.
+- New scenario cards and scenario discovery screen.
+- Refreshed onboarding and lesson detail.
+- New chat UI, vocabulary, flashcards, progress and profile screens.
+- Existing Cubit, Hive, local content and AI service logic retained.
+- Run flutter pub get, flutter analyze, flutter test and flutter run before final demo.
